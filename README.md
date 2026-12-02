@@ -1,2 +1,3 @@
 # mhp-club-app
-MHP CLUB APP v2 — وب‌اپلیکیشن باشگاه کشتی و فیتنس MHP (متد MHP-PRO)
+
+MHP CLUB APP v2 — auto-deploys to https://www.mhpclub.net via Vercel on every push to main.
